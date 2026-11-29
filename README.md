@@ -237,3 +237,7 @@ pwsh -NoProfile -File tools\test_product.ps1
 ## 授權條款 (License)
 
 [MIT](LICENSE)
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
